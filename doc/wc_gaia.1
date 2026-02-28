@@ -1,0 +1,37 @@
+.TH WC_GAIA 1 "28 February 2026" "wc_gaia 1.0" "User Commands"
+.SH NAME
+wc_gaia \- word count utility (personalized)
+.SH SYNOPSIS
+.B wc_gaia
+[\fIOPTIONS\fR] [\fIFILE\fR]
+.SH DESCRIPTION
+Counts lines, words, and characters in the specified file or standard input.
+Without options, prints all three metrics.
+
+Options:
+.TP
+.BR \-l
+Print line count only.
+.TP
+.BR \-w
+Print word count only.
+.TP
+.BR \-c
+Print character count only.
+Combined short options are permitted (e.g., \fB\-lw\fR).
+
+.SH EXAMPLES
+.BR wc_gaia \-l myfile.txt
+.RS
+Count lines in myfile.txt.
+.RE
+
+.BR echo "foo bar" \| wc_gaia \-w
+.RS
+Count words from stdin.
+.RE
+
+.SH AUTHOR
+hillman
+.SH "COPYRIGHT"
+Copyright 2026 hillman.  Licensed under the GPLv3.
